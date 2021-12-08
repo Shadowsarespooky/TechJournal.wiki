@@ -1,4 +1,4 @@
-# Journal Week 05
+
 ### Computer System Design
 There different types of workstations that have varying requirements to function. Graphic Design workstations need a powerful RAM system and high-end video cards for software and large, HD displays that can show the work they are doing. Other work stations or setups are Gaming PCs, Audio/Video editing,  NAS devices, and thin clients(laptops or normal wok at home pcs). Another type are Virtual Workstations that are computers used on a single hardware pc for multiples uses. Then there are computers that are used to run machines and not have much interaction with people. With all these computers being made and used, it is important to create a design or path for those computers to be recycled or destroyed effectively.
 ### Motherboard and Associated Component Design

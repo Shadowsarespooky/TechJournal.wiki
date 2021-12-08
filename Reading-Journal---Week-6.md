@@ -1,1 +1,1 @@
-# Week 6 Journal
+# Journal Week 6 

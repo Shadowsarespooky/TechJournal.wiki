@@ -7,6 +7,7 @@
 * [[Reading Journal 5]]
 * [[Reading Journal 6]]
 * [[Reading Journal 8]]
+* [[Reading Journal 9]]
 
 ## Labs
 

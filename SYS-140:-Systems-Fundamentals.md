@@ -12,4 +12,4 @@
 
 ## Labs
 
-*
+* [[Lab Entries and Notes]]

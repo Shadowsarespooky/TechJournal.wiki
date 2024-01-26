@@ -1,4 +1,5 @@
 Welcome to the TechJournal wiki!
 
 * [[SYS-140: Systems Fundamentals]]
-* [[SEc-110: Cybersecurity Fundamentals]]
+* [[SEC-110: Cybersecurity Fundamentals]]
+* [[SYS-320: Automation and Scripting]]

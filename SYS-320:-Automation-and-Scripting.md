@@ -1,4 +1,4 @@
-Date 1/26/24
+* [[Date 1/26/24 Cmdlets]]
 #### PowerShell Cmdlets Members
 * Cmdlets - Native PowerShell commands - performs action and return object
 * PowerShell uses Verb-Noun name pair to name cmdlets - EX: Get-Help

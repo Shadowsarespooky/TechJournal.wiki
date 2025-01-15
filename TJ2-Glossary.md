@@ -1,3 +1,4 @@
+## Risk, Adversity, and Trust
 ### Glossary - Words I’m learning
 * DLP - DATA Loss Prevention
 * Procedures to regulate knowledge and permissions for users in an organization or group

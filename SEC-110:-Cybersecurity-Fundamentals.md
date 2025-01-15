@@ -3,7 +3,7 @@
 **Description:**
 
 ## Tech Journal Entries
-* [[TJ1 - Glossary]]
+* [[TJ1 Glossary]]
 
 ## Labs
 *

@@ -1,3 +1,5 @@
+## Cybersecurity Basics
+
 ### Glossary
 * Domain - Domain is the location of a website, [www.google.com](http://www.google.com/) has an IP address of 216.58.216.164. The domain name being google.com.
 * NIST - National Institute of Standards and Technology, manages and sets standards and guidelines for security in cyber security, and understanding and framing the potential risks, and how to protect networks.  

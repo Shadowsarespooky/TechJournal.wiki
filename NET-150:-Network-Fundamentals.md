@@ -7,3 +7,4 @@
 * [[Lab 2-1: Intro to Packet Tracer and Deploying/Pinging Devices]]
 * [[Lab 2-2 - Observing LAN Activity]]
 * [[Lab 3-1 - ARP Observation]]
+* [[LAB 3-2 - Exploring Broadcast Domains]]

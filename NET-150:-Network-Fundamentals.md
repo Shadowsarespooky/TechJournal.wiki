@@ -1,6 +1,8 @@
 ## Tech Journals
 * [[TJ Week 1]]
-* 
+* [[TJ Week 2]]
+* [[TJ Week 3]]
+* [[TJ Week 4]]
 
 ## Labs
 * [[Lab 1-1 Network Connectivity testing]]

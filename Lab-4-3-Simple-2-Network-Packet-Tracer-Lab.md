@@ -9,7 +9,7 @@ Build and observe a Simple Network with 2 Networks
 
 ### Summary
 
-In this lab I used Cisco Packet Tracer to simulate building a network with two networks, and configuring the devices to have their IP addresses, subnet mask, and default gateways. As well as simulating what a ping between two devices across two networks looks like. No problems were encountered during this lab. Some useful instructions I learned was saving NVRAM helped the Router save the MAC addresses it has a record of. 
+In this lab I used Cisco Packet Tracer to simulate building a network with two networks, and configuring the devices to have their IP addresses, subnet mask, and default gateways. As well as simulating what a ping between two devices across two networks looks like. No problems were encountered during this lab, perhaps just some confusion navigating the different tabs. Some useful instructions I learned was saving NVRAM helped the Router save the MAC addresses it has a record of. 
 
 Things to Consider:
 * Document the use of "Simulation Mode"

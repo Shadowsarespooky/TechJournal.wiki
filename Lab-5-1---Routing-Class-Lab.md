@@ -14,4 +14,5 @@ In this lab I made a network with a router, switch, sniffer, and a few PCS, and 
 
 Things to Consider:
 * How did you connect to a router?
+
 In order to connect to the router first, you need to add interfaces to it, then with the PCs, I had to use crossover cables since there is no switch between them. With the switch I used a copper straight through since a switch and router are meant to be connected and have similar interfaces. 

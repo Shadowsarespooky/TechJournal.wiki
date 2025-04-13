@@ -19,3 +19,4 @@
 * [[Lab 7-1 - VLSM]]
 * [[Lab 10-1 Packet Tracer - RIP Lab]]
 * [[Lab 11-1: VLANs in Packet Tracer Part 1]]
+* [[LAB 12-1 - Building a WLAN in Packet Tracer]]
